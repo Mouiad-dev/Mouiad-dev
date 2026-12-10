@@ -13,7 +13,7 @@
   <a href="mailto:mouiad.ali.work@gmail.com"><img src="https://img.shields.io/badge/Email-Get_in_touch-374151?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </p>
 
-I'm a **Senior Engineer  with 8+ years building scalable Python and Django systems for fintech and insurance. My focus is performance, security hardening, and system architecture. For the past **year and a bit** I've also been building with LLMs, **in production at work and in my own lab**.
+I'm a **Senior Engineer** with 8+ years building scalable Python and Django systems for fintech and insurance. My focus is performance, security hardening, and system architecture. For the past **year and a bit** I've also been building with LLMs, **in production at work and in my own lab**.
 
 ### Tech stack
 
